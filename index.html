@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta -->
+  <title>Severance Pay Calculator USA 2025 | How Much Severance Should I Get?</title>
+  <meta name="description" content="Free US severance pay calculator for 2025. Estimate your severance package by state, years of service, salary, industry, and job level. Includes WARN Act check, COBRA cost, and negotiation tips." />
+  <meta name="keywords" content="severance pay calculator, severance calculator USA, how much severance, severance package estimator, WARN Act, COBRA cost, 2025 severance pay, layoff calculator, severance negotiation" />
+  <meta name="author" content="DarnOsint" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://DarnOsint.github.io/us-severance-pay-calculator/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Severance Pay Calculator USA 2025 | How Much Severance Should I Get?" />
+  <meta property="og:description" content="Free tool to estimate your US severance package. WARN Act check, COBRA costs, negotiation tips — all in one place." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://DarnOsint.github.io/us-severance-pay-calculator/" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Severance Pay Calculator USA 2025" />
+  <meta name="twitter:description" content="Free US severance pay calculator. Estimate your package, check WARN Act rights, and get negotiation tips." />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Severance Pay Calculator USA 2025",
+    "description": "Free US severance pay calculator. Estimate your package based on state, years of service, salary, industry, and job level.",
+    "url": "https://DarnOsint.github.io/us-severance-pay-calculator/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Any",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <div class="logo">
+          <span class="logo-icon">⚖️</span>
+          <span class="logo-text">SeveranceCalc</span>
+          <span class="logo-badge">USA 2025</span>
+        </div>
+        <p class="header-tagline">Know your rights. Estimate your package. Negotiate with confidence.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Donate Banner -->
+  <div class="donate-banner">
+    <div class="container">
+      <span class="donate-icon">💖</span>
+      <span class="donate-text">This tool is <strong>100% free</strong>. If it helped you, please consider a small donation to keep it running!</span>
+      <button class="donate-btn" onclick="document.getElementById('donate-section').scrollIntoView({behavior:'smooth'})">Donate</button>
+    </div>
+  </div>
+
+  <!-- Main -->
+  <main class="container">
+
+    <!-- Disclaimer -->
+    <div class="disclaimer-card">
+      <span class="disclaimer-icon">⚠️</span>
+      <p><strong>Important:</strong> There is <strong>no US federal law requiring severance pay.</strong> Severance is contractual or offered as goodwill. These estimates reflect industry standards — not legal guarantees. Consult an employment attorney for advice specific to your situation.</p>
+    </div>
+
+    <!-- Calculator Form -->
+    <section class="card calculator-card" aria-label="Severance Calculator">
+      <h1 class="card-title">Severance Pay Calculator</h1>
+      <p class="card-subtitle">Fill in your details below to estimate your severance package.</p>
+
+      <form id="calculatorForm" novalidate>
+
+        <div class="form-grid">
+
+          <!-- State -->
+          <div class="form-group">
+            <label for="state">State <span class="required">*</span></label>
+            <select id="state" name="state" required>
+              <option value="">— Select your state —</option>
+              <option>Alabama</option><option>Alaska</option><option>Arizona</option>
+              <option>Arkansas</option><option>California</option><option>Colorado</option>
+              <option>Connecticut</option><option>Delaware</option><option>Florida</option>
+              <option>Georgia</option><option>Hawaii</option><option>Idaho</option>
+              <option>Illinois</option><option>Indiana</option><option>Iowa</option>
+              <option>Kansas</option><option>Kentucky</option><option>Louisiana</option>
+              <option>Maine</option><option>Maryland</option><option>Massachusetts</option>
+              <option>Michigan</option><option>Minnesota</option><option>Mississippi</option>
+              <option>Missouri</option><option>Montana</option><option>Nebraska</option>
+              <option>Nevada</option><option>New Hampshire</option><option>New Jersey</option>
+              <option>New Mexico</option><option>New York</option><option>North Carolina</option>
+              <option>North Dakota</option><option>Ohio</option><option>Oklahoma</option>
+              <option>Oregon</option><option>Pennsylvania</option><option>Rhode Island</option>
+              <option>South Carolina</option><option>South Dakota</option><option>Tennessee</option>
+              <option>Texas</option><option>Utah</option><option>Vermont</option>
+              <option>Virginia</option><option>Washington</option><option>West Virginia</option>
+              <option>Wisconsin</option><option>Wyoming</option>
+            </select>
+            <span class="field-hint" id="state-hint"></span>
+          </div>
+
+          <!-- Annual Salary -->
+          <div class="form-group">
+            <label for="salary">Annual Salary (USD) <span class="required">*</span></label>
+            <div class="input-prefix-wrap">
+              <span class="input-prefix">$</span>
+              <input type="number" id="salary" name="salary" placeholder="85000" min="1" max="10000000" required />
+            </div>
+          </div>
+
+          <!-- Years of Service -->
+          <div class="form-group">
+            <label for="years">Years of Service <span class="required">*</span></label>
+            <input type="number" id="years" name="years" placeholder="5" min="0.5" max="60" step="0.5" required />
+            <span class="field-hint">Partial years accepted (e.g. 2.5)</span>
+          </div>
+
+          <!-- Industry -->
+          <div class="form-group">
+            <label for="industry">Industry <span class="required">*</span></label>
+            <select id="industry" name="industry" required>
+              <option value="">— Select your industry —</option>
+              <option value="tech">Technology / Software</option>
+              <option value="finance">Finance / Banking / Insurance</option>
+              <option value="healthcare">Healthcare / Pharma / Biotech</option>
+              <option value="manufacturing">Manufacturing / Engineering</option>
+              <option value="retail">Retail / E-Commerce</option>
+              <option value="hospitality">Hospitality / Food Service</option>
+              <option value="media">Media / Marketing / Advertising</option>
+              <option value="education">Education / Nonprofit</option>
+              <option value="government">Government / Public Sector</option>
+              <option value="legal">Legal / Professional Services</option>
+              <option value="construction">Construction / Real Estate</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <!-- Job Level -->
+          <div class="form-group">
+            <label for="level">Job Level <span class="required">*</span></label>
+            <select id="level" name="level" required>
+              <option value="">— Select your level —</option>
+              <option value="entry">Entry-Level (IC / Associate)</option>
+              <option value="mid">Mid-Level (Specialist / Analyst)</option>
+              <option value="senior">Senior (Senior / Staff / Lead)</option>
+              <option value="executive">Executive (Director / VP / C-Suite)</option>
+            </select>
+          </div>
+
+          <!-- Company Size (WARN Act) -->
+          <div class="form-group">
+            <label for="companySize">Company Size (employees)</label>
+            <select id="companySize" name="companySize">
+              <option value="">— Select approximate size —</option>
+              <option value="under50">Under 50 employees</option>
+              <option value="50to99">50 – 99 employees</option>
+              <option value="100plus">100+ employees (WARN Act may apply)</option>
+            </select>
+            <span class="field-hint">Used to check WARN Act eligibility</span>
+          </div>
+
+          <!-- COBRA Coverage -->
+          <div class="form-group">
+            <label for="cobraType">Health Insurance Coverage</label>
+            <select id="cobraType" name="cobraType">
+              <option value="individual">Individual coverage</option>
+              <option value="family">Family coverage</option>
+              <option value="none">No employer health insurance</option>
+            </select>
+            <span class="field-hint">Used to estimate COBRA continuation cost</span>
+          </div>
+
+          <!-- COBRA Months -->
+          <div class="form-group">
+            <label for="cobraMonths">COBRA Estimate Duration (months)</label>
+            <input type="number" id="cobraMonths" name="cobraMonths" placeholder="3" min="1" max="18" value="3" />
+            <span class="field-hint">Max 18 months under federal COBRA law</span>
+          </div>
+
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="calc-btn" id="calcBtn">
+          <span class="btn-icon">🧮</span> Calculate My Severance
+        </button>
+
+      </form>
+    </section>
+
+    <!-- Results (hidden until calculated) -->
+    <section class="card results-card hidden" id="resultsSection" aria-live="polite" aria-label="Severance Estimate Results">
+
+      <div class="results-header">
+        <h2>Your Severance Estimate</h2>
+        <p id="resultsMeta" class="results-meta"></p>
+      </div>
+
+      <!-- Severity Range -->
+      <div class="range-grid">
+        <div class="range-box range-low">
+          <span class="range-label">Low Estimate</span>
+          <span class="range-value" id="rangeLow">—</span>
+          <span class="range-sub" id="rangeLowWeeks">—</span>
+        </div>
+        <div class="range-box range-typical">
+          <span class="range-label">Typical Estimate</span>
+          <span class="range-value" id="rangeTypical">—</span>
+          <span class="range-sub" id="rangeTypicalWeeks">—</span>
+        </div>
+        <div class="range-box range-high">
+          <span class="range-label">High Estimate</span>
+          <span class="range-value" id="rangeHigh">—</span>
+          <span class="range-sub" id="rangeHighWeeks">—</span>
+        </div>
+      </div>
+
+      <!-- Breakdown -->
+      <div class="breakdown-grid">
+        <div class="breakdown-item">
+          <span class="breakdown-label">Weekly Pay</span>
+          <span class="breakdown-value" id="weeklyPay">—</span>
+        </div>
+        <div class="breakdown-item">
+          <span class="breakdown-label">Monthly Pay</span>
+          <span class="breakdown-value" id="monthlyPay">—</span>
+        </div>
+        <div class="breakdown-item">
+          <span class="breakdown-label">Typical Severance (weeks)</span>
+          <span class="breakdown-value" id="typicalWeeks">—</span>
+        </div>
+        <div class="breakdown-item">
+          <span class="breakdown-label">Industry Rate</span>
+          <span class="breakdown-value" id="industryRate">—</span>
+        </div>
+        <div class="breakdown-item">
+          <span class="breakdown-label">Level Multiplier</span>
+          <span class="breakdown-value" id="levelMultiplier">—</span>
+        </div>
+        <div class="breakdown-item">
+          <span class="breakdown-label">Formula Used</span>
+          <span class="breakdown-value" id="formulaUsed">—</span>
+        </div>
+      </div>
+
+      <!-- WARN Act -->
+      <div class="warn-box" id="warnBox">
+        <div class="warn-header">
+          <span class="warn-icon" id="warnIcon">📋</span>
+          <h3>WARN Act Status</h3>
+        </div>
+        <p id="warnText"></p>
+      </div>
+
+      <!-- COBRA -->
+      <div class="cobra-box" id="cobraBox">
+        <div class="cobra-header">
+          <span class="cobra-icon">🏥</span>
+          <h3>COBRA Health Insurance Continuation</h3>
+        </div>
+        <div class="cobra-grid" id="cobraGrid"></div>
+        <p class="cobra-note">COBRA allows you to keep your employer's health plan for up to 18 months after separation. You pay the full premium (employer's share + your share + 2% admin fee). 2025 national average rates shown.</p>
+      </div>
+
+      <!-- Negotiation Tips -->
+      <div class="tips-box">
+        <div class="tips-header">
+          <span class="tips-icon">💼</span>
+          <h3>Severance Negotiation Checklist</h3>
+        </div>
+        <p class="tips-intro">Severance is almost always negotiable. Use this checklist to maximize your package:</p>
+        <ul class="tips-list" id="tipsList"></ul>
+      </div>
+
+      <!-- Recalculate -->
+      <button class="recalc-btn" onclick="document.getElementById('calculatorForm').scrollIntoView({behavior:'smooth'})">
+        ↩ Recalculate
+      </button>
+
+    </section>
+
+    <!-- FAQ -->
+    <section class="card faq-card">
+      <h2 class="card-title">Frequently Asked Questions</h2>
+
+      <details class="faq-item">
+        <summary>Is there a law requiring my employer to pay severance?</summary>
+        <p>No. There is no US federal law requiring employers to offer severance pay. The Fair Labor Standards Act (FLSA) does not mandate severance. Severance is either required by your employment contract or company policy, or offered voluntarily. Some states have additional protections — consult an employment attorney in your state for specifics.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>What is the standard severance formula?</summary>
+        <p>The most common industry standard is <strong>1–2 weeks of pay per year of service</strong>. Executives typically receive more (1 month per year, often with a cap). The exact amount depends on your employer, industry, job level, and negotiation.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>What is the WARN Act?</summary>
+        <p>The Worker Adjustment and Retraining Notification (WARN) Act requires employers with <strong>100 or more employees</strong> to give <strong>60 calendar days' advance written notice</strong> before a mass layoff (50+ employees or 33%+ of workforce) or plant closing. If notice isn't given, affected employees may be owed up to 60 days of back pay and benefits.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Can I negotiate my severance package?</summary>
+        <p>Yes — and you should. Many employers expect negotiation. You can ask for more weeks of pay, extended benefits, accelerated vesting, outplacement services, positive references, and removal of non-compete clauses. Having an employment attorney review any severance agreement before signing is strongly recommended.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Should I sign the severance agreement right away?</summary>
+        <p>No. You are entitled to time to review. Under the Older Workers Benefit Protection Act (OWBPA), employees age 40+ must be given at least <strong>21 days</strong> to consider a severance agreement that waives ADEA claims, and 7 days to revoke after signing. Even if under 40, take time to review — and consult an attorney.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>What is COBRA and how much does it cost?</summary>
+        <p>COBRA (Consolidated Omnibus Budget Reconciliation Act) lets you continue your employer-sponsored health insurance for up to 18 months after leaving a job. You pay the full premium — both your share and the employer's share, plus a 2% administrative fee. The 2025 national average is approximately <strong>$609/month for individual coverage</strong> and <strong>$1,734/month for family coverage</strong>.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Are severance payments taxable?</summary>
+        <p>Yes. Severance payments are generally treated as ordinary income and subject to federal and state income taxes, Social Security, and Medicare (FICA) taxes. Your employer will typically withhold taxes and include severance on your W-2. Consult a tax professional for your specific situation.</p>
+      </details>
+
+    </section>
+
+    <!-- Donate Section -->
+    <section class="card donate-card" id="donate-section">
+      <div class="donate-inner">
+        <span class="donate-heart">💖</span>
+        <h2>Support This Free Tool</h2>
+        <p>This calculator is completely free, with no ads, no paywalls, and no data collection. If it saved you time or helped you negotiate a better package, please consider a small donation to keep it running.</p>
+        <div class="crypto-grid">
+          <div class="crypto-item">
+            <span class="crypto-label">Bitcoin (BTC)</span>
+            <div class="crypto-address-wrap">
+              <code class="crypto-address" id="btcAddress">bc1pzwa89e05x3ym25729tdduc0t77ktpe2xf24mwlw6ryamx3dz6v9q478eul</code>
+              <button class="copy-btn" onclick="copyAddress('btcAddress', this)" title="Copy BTC address">Copy</button>
+            </div>
+          </div>
+          <div class="crypto-item">
+            <span class="crypto-label">Solana (SOL)</span>
+            <div class="crypto-address-wrap">
+              <code class="crypto-address" id="solAddress">DScse4Skd1JpW3sc7RrdMeJdZVkUpXw6X98B28Uv9Gmp</code>
+              <button class="copy-btn" onclick="copyAddress('solAddress', this)" title="Copy SOL address">Copy</button>
+            </div>
+          </div>
+        </div>
+        <p class="donate-thanks">Every contribution, no matter how small, makes a real difference. Thank you! 🙏</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 <a href="https://github.com/DarnOsint" target="_blank" rel="noopener">DarnOsint</a> — MIT License</p>
+      <p>This tool provides estimates for informational purposes only. It does not constitute legal or financial advice.</p>
+      <p>
+        <a href="https://github.com/DarnOsint/us-severance-pay-calculator" target="_blank" rel="noopener">View on GitHub</a>
+        &nbsp;·&nbsp;
+        <a href="#donate-section" onclick="document.getElementById('donate-section').scrollIntoView({behavior:'smooth'});return false;">Donate</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
